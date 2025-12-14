@@ -1,0 +1,27 @@
+# Virtual environments
+myenv/
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Frontend (since it's not part of the practice focus)
+frontend/
+
+# Database
+*.db
+*.sqlite
+
+# OS
+.DS_Store
+Thumbs.db
