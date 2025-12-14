@@ -35,11 +35,15 @@ This project was specifically designed to practice and demonstrate proficiency i
 
 ```
 .
-├── main.py          # FastAPI application and route handlers
-├── database.py      # Database connection and session setup
-├── database_models.py # SQLAlchemy ORM models
-├── models.py        # Pydantic data models
-└── README.md        # Project documentation
+├── backend/
+│   ├── main.py          # FastAPI application and route handlers
+│   ├── database.py      # Database connection and session setup
+│   ├── database_models.py # SQLAlchemy ORM models
+│   └── models.py        # Pydantic data models
+├── frontend/            # Frontend components (for testing only)
+├── README.md            # Project documentation
+├── requirements.txt     # Project dependencies
+└── .gitignore           # Files and folders to exclude from git
 ```
 
 ## 🚀 Getting Started
@@ -50,7 +54,7 @@ This project was specifically designed to practice and demonstrate proficiency i
    ```
 
 2. **Configure Database**
-   Update credentials in `database.py`:
+   Update credentials in `backend/database.py`:
    ```python
    username = 'your_mysql_username'
    password = 'your_mysql_password'
@@ -61,7 +65,7 @@ This project was specifically designed to practice and demonstrate proficiency i
 
 3. **Run the Application**
    ```bash
-   uvicorn main:app --reload
+   uvicorn backend.main:app --reload
    ```
 
 4. **Access API Documentation**
